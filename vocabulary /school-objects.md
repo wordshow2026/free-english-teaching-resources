@@ -197,6 +197,7 @@ Teachers can turn school object vocabulary into interactive quizzes, matching ac
 
 Explore: https://wordshow.net
 
+See more at: [word show](https://free-english-learning-resources-98813b.gitlab.io/)
 ---
 
 *This resource is designed for English language teaching and learning. Teachers are welcome to adapt the activities to suit their students' needs.*
