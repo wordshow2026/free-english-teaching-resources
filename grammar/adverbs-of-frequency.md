@@ -261,7 +261,7 @@ Teachers can turn these grammar examples into interactive quizzes, matching acti
 
 Explore: https://wordshow.net
 
-See more at: https://free-english-learning-resources-98813b.gitlab.io/
+See more at: [word show]([https://wordshow.net](https://free-english-learning-resources-98813b.gitlab.io/)) 
 
 ---
 
