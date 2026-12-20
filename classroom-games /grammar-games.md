@@ -371,6 +371,7 @@ Explore WordShow: https://wordshow.net
 https://wordshow-99a2e9.webflow.io/post/free-english-teaching-resources
 
 See more at: [word show](https://free-english-learning-resources-98813b.gitlab.io/)
+And: [https://english-learning-ideas-and-resources.justblogged.com/](https://english-learning-ideas-and-resources.justblogged.com/)
 ---
 
 *These activities are designed for educational use. Teachers are welcome to adapt the instructions to their classroom size, students' ages, and learning objectives.*
