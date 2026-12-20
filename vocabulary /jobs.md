@@ -203,7 +203,7 @@ Teachers can turn these job vocabulary words into interactive quizzes, matching 
 
 Explore: https://wordshow.net
 
-See more at: https://free-english-learning-resources-98813b.gitlab.io/
+See more at: [word show]([https://wordshow.net](https://free-english-learning-resources-98813b.gitlab.io/)) 
 ---
 
 *This resource is designed for English language teaching and learning. Teachers are welcome to adapt the activities to suit their students' needs.*
